@@ -1,0 +1,128 @@
+/* ==================================================
+   faculdade.css - Estilos do Hub Acadêmico
+   ================================================== */
+
+   .header-academico {
+    text-align: center;
+    margin-bottom: 32px;
+    padding-top: 10px;
+   }
+
+   .link-voltar {
+    display: inline-block;
+    color: var(--cor-destaque);
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-bottom: 16px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    transition: transform 0.2s ease;
+   }
+
+   .link-voltar:hover {
+    transform: translateX(-4px);
+   }
+
+/* --- MÓDULO DE DESTAQUE (CONTAGEM REGRESSIVA) --- */
+.modulo-destaque {
+    text-align: center;
+    background-color: var(--cor-card);
+    border-top: 4px solid var(--cor-destaque); /* Uma barra superior com a cor da Renascença */
+}
+
+.subtexto {
+    font-size: 0.85rem;
+    color: var(--cor-texto-secundario);
+    margin-bottom: 16px;
+}
+
+.display-tempo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 12px;
+}
+
+.numero-grande {
+    font-size: 4rem;
+    font-weight: bold;
+    color: var(--cor-texto);
+    line-height: 1;
+}
+
+.legenda-tempo {
+    font-size: 0.9rem;
+    color: var(--cor-texto-secundario);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 8px;
+}
+
+/* --- MÓDULO DE FOCO (POMODORO) --- */
+.modulo-foco {
+    text-align: center;
+}
+
+.relogio-pomodoro {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: var(--cor-texto);
+    margin: 20px 0;
+    font-variant-numeric: tabular-nums; /* Garante que os números não fiquem tremendo ao mudar */
+    background-color: var(--cor-fundo);
+    padding: 16px;
+    border-radius: var(--raio-borda);
+    border: 1px solid var(--cor-borda);
+}
+
+.acoes-foco {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.btn-primario, .btn-secundario {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 12px 20px;
+    border-radius: var(--raio-borda);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: bold;
+}
+
+.btn-primario {
+    background-color: var(--cor-destaque);
+    color: var(--cor-fundo);
+    border: none;
+    flex: 1;
+}
+
+.btn-primario:hover {
+    background-color: #831800;
+    transform: translateY(-2px);
+}
+
+.btn-secundario {
+    background-color: transparent;
+    color: var(--cor-texto-secundario);
+    border: 1px solid var(--cor-borda);
+}
+
+.oculto {
+    display: none !important; /*!important força a regra de estilo a ter prioridade máxima sobre as outras regras aplicadas no mesmo elemento*/
+}
+
+/* --- LISTA DE LEMBRETES --- */
+.lista-lembretes {
+    list-style-type: square;
+    padding-left: 20px;
+    margin-top: 12px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+.lista-lembretes li {
+    margin-bottom: 8px;
+}

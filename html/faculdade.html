@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Faculdade</title>
+    <link rel="stylesheet" href="/css/index.css">
+    <link rel="stylesheet" href="/css/faculdade.css">
+</head>
+<body>
+    
+    <header class="header-academico">
+        <a href="index.html" class="link-voltar">← Voltar aos Aposentos</a>
+        <h1>TADS & Estudos</h1>
+        <p>Disciplina é a ponte entre metas e realizações.</p>
+    </header>
+
+    <main class="dashboard-menu">
+
+        <!--Módulo 1 - contagem regressiva -->
+        <section class="card modulo-destaque">
+            <h3>⏳ Contagem para as Provas</h3>
+            <p class="subtexto">Início na semana de 14 de Setembro</p>
+
+            <div class="display-tempo">
+                <span id="dias-restantes" class="numero-grande">--</span>
+                <span class="legenda-tempo">dias restantes</span>
+            </div>
+        </section>
+
+        <!-- Módulo 2: Zona de Foco (Método Pomodoro) -->    
+         <section class="card modulo-foco">
+            <h3>🧠 Sessão de Foco - Método Pomodoro</h3>
+            <p>Blocos de 25 minutos para estudo profundo.</p>
+
+            <div class="relogio-pomodoro" id="relogio">25:00</div>
+            
+            <div class="acoes-foco">
+                <button id="btn-iniciar-foco" class="btn-primario">Iniciar Sessão</button>
+                <button id="btn-pausar-foco" class="btn-secundario oculto">Pausar</button>
+            </div>
+         </section>
+
+        <!-- Módulo 3: Lembretes Rápidos-->
+        <section class="card">
+            <h3>Anotações Rápidas</h3>
+            <ul class="lista-lembretes">
+                <li>Revisar Matéria de Estatística</li>
+                <li>Escrever mais uma parte do TCC</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <script src="/js/faculdade.js"></script>
+     
+</body>
+</html>

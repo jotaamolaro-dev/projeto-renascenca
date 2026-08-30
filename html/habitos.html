@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Hábitos</title>
+    <!-- 1. Carrega o núcleo (cores, tipografia, layout base) -->
+    <link rel='stylesheet' href='/css/index.css'>
+    <!-- 2. Carrega as especificidades da tela de hábitos -->
+    <link rel="stylesheet" href="/css/habitos.css"
+</head>
+<body>
+    <header>
+    <!-- Link para voltar para a página inicial-->
+     <a href="index.html" class="link-voltar">← Voltar aos aposentos</a>
+     <h1>Seus Hábitos</h1>
+     <p>A excelência não é um ato, mas sim um hábito.</p>
+     </header>
+
+     <main class="dashboard-menu">
+        <!-- o container onde serão listados os hábitos -->
+         <div class="mood-tracker" style="text-align: left;">
+            <h2>Checklist de Hoje</h2>
+
+            <ul id=""lista-habitos" class="lista-sem-estilo">
+            <!--Os itens serão gerados aqui pelo JavScript depois,
+            colocarei dois exemplos fixos pra testar por enquanto-->
+            <li class="item-habito">
+                <label>
+                <input type="checkbox" class="check-habito" data-nome="Corrida Matinal">
+                <span class="texto-habito">Corrida Matinal</span>
+                </label>
+            </li>
+
+            <li class="item-habito">
+                <label>
+                <input type="checkbox" class="check-habito" data-nome="Estudar ADS">
+                <span class="texto-habito">Estudar ADS (Bloco de 1h)</span>
+                </label>
+            </li>
+            </ul>
+
+         </div>
+     </main>
+
+     <!--Mesmo script do banco da tela inicial-->
+     <script src="https://cdn.jsdelivr.net/npm/pouchdb@8.0.1/dist/pouchdb.min.js"></script>
+     <script src="/js/habitos.js"></script>
+</body>
+</html>

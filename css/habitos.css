@@ -1,0 +1,63 @@
+.link-voltar {
+    display: inline-block;
+    color: var(--cor-destaque);
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-bottom: 16px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    transition: transform 0.2s ease;
+}
+
+.link-voltar:hover {
+    transform: translateX(-4px); /*animação suave para a esquerda, indicando voltar*/
+}
+
+/*Área da lista*/
+.lista-sem-estilo {
+    list-style: none;
+    padding: 0;
+}
+
+.item-habito {
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed var(--cor-borda);
+    transition: background-color 0.3s ease;
+}
+.item-habito:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+/* Efeito ao passar o mouse sobre a linha toda */
+.item-habito:hover {
+    background-color: rgba(232, 216, 200, 0.3); /*tom suave da cor hover, preciso descobrir a extensão de cor automática*/
+    border-radius: 4px;
+}
+
+/* Estilo do texto e checkbox */
+
+.item-habito label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.1rem;
+    color: var(--cor-texto);
+    padding: 4px 8px; /*aréa extra de clique*/
+}
+
+.check-habito {
+    width: 22px;
+    height: 22px;
+    margin-right: 14px;
+    accent-color: var(--cor-destaque); /*cor siena queimado para o 'tick' */
+    cursor: pointer;
+}
+
+/*efeito de "concluido" (riscado) com o JavaScript futuramente*/
+.habito-concluido .texto-habito {
+    text-decoration: line-through;
+    color: var(--cor-texto-secundario);
+}

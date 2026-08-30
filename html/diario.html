@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Diário</title>
+    <!-- Reaproveitamos as cores e fonte base -->
+    <link rel="stylesheet" href="/css/index.css">
+    <!-- Arquivo específico para o visual de feed/timeline -->
+    <link rel="stylesheet" href="/css/diario.css">
+</head>
+<body>
+    
+<header class="header-diario">
+    <div class="topo-diario">
+    <a href="/html/index.html" class="link-voltar">← Voltar aos Aposentos</a>
+    <h1>Seus Cadernos</h1>
+    <p>Escolha um diário para registrar ou relembrar memórias.</p>
+</header>
+    
+
+    <!-- Estante de diários (no futuro, haverão os secretos e os compartilhados)-->
+     <!--usando a mesma lógica da home-->
+
+     <main class="dashboard-menu" id="estante-diarios">
+
+        <!--Caderno 1-->
+        <a href="/html/feed.html?caderno=pessoal" class="card card-caderno" data-id="pessoal">
+            <!-- Espaço reservado para a futura foto de capa -->
+             <div class="capa-caderno capa-pessoal"></div>
+             <div class="conteudo-caderno">
+                <h3>Diário Pessoal</h3>
+                <p>Pensamentos, e cotidiano</p>
+                <span class="status-caderno">🔒 Privado</span>
+             </div>
+        </a>
+
+        <!--Caderno 2-->
+        <a href="/html/feed.html?caderno=projetos" class="card card-caderno" data-id="projetos">
+            <div class="capa-caderno capa-projetos"></div>
+            <div class="conteudo-caderno">
+                <h3>Dev & Projetos</h3>
+                <p>Anotações de um DEV e códigos.</p>
+                <span class="status-caderno">🔒 Privado</span>
+            </div>
+        </a>
+
+        <!-- Caderno 3 (O Compartilhado que você mencionou) -->
+        <a href="/html/feed.html?caderno=viagens" class="card card-caderno" data-id="viagens">
+            <div class="capa-caderno capa-viagens"></div>
+            <div class="conteudo-caderno">
+                <h3>Viagens e Natureza</h3>
+                <p>Registros fotográficos e rotas.</p>
+                <span class="status-caderno">👥 Compartilhado</span>
+            </div>
+        </a>
+
+        <button id="btn-novo-caderno" class="btn-secundario" style="margin-top: 10px;">+ Criar Novo Caderno</button>
+     </main>
+
+     <!--Scripts-->
+    <script src="https://cdn.jsdelivr.net/npm/pouchdb@8.0.1/dist/pouchdb.min.js"></script>
+    <script src="/js/feed.js"></script>
+
+
+</body>
+</html>

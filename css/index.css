@@ -1,0 +1,165 @@
+/* 1. Variáveis de Cores: Paleta Renascentista */
+:root {
+    /* Fundo: Lembra papel pergaminho claro */
+    --cor-fundo: #F4F1EA;      
+    
+    /* Texto: Sépia bem escuro, quase preto, como tinta de pena */
+    --cor-texto: #2C2621;      
+    
+    /* Texto Secundário: Marrom acinzentado */
+    --cor-texto-secundario: #7A6F62;
+    
+    /* Cards: Um tom levemente mais claro que o fundo, para destacar */
+    --cor-card: #FCFAFA;
+    
+    /* Bordas: Ouro envelhecido suave */
+    --cor-borda: #D4C4A8;
+    
+    /* Hover/Destaque: Siena Queimado (Vermelho terroso renascentista) */
+    --cor-hover: #E8D8C8;
+    --cor-destaque: #8C4331; 
+    
+    --sombra: 0 4px 8px rgba(44, 38, 33, 0.08);
+    --raio-borda: 12px; 
+}
+
+/* 2. Reset Básico e Fontes (Estilo livro antigo) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Georgia", "Times New Roman", serif; 
+}
+
+/* 3. Estrutura Principal: Simulando a tela do app */
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    max-width: 500px; /* No computador, ele fica com largura de app de celular */
+    margin: 0 auto;
+    padding: 24px;
+}
+
+/* 4. Cabeçalho (Header) */
+header {
+    text-align: center;
+    margin-bottom: 32px;
+    padding-top: 10px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+#frase_diaria {
+    font-size: 1rem;
+    color: var(--cor-texto-secundario);
+    font-style: italic;
+    margin-bottom: 24px;
+}
+
+/* 5. Mood Tracker */
+.mood-tracker {
+    background-color: var(--cor-card);
+    padding: 20px;
+    border-radius: var(--raio-borda);
+    box-shadow: var(--sombra);
+    border: 1px solid var(--cor-borda);
+}
+
+.mood-tracker h2 {
+    font-size: 1rem;
+    margin-bottom: 16px;
+    color: var(--cor-texto-secundario);
+}
+
+.mood-options {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.mood-button {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    font-size: 1.8rem;
+    width: 48px;
+    height: 48px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease, border 0.2s ease;
+}
+
+/* O destaque em Siena Queimado ao passar o mouse ou clicar */
+.mood-button:hover, .mood-button:active {
+    transform: scale(1.15);
+    background-color: var(--cor-hover);
+    border: 1px solid var(--cor-destaque);
+}
+
+/* 6. Dashboard (Os Cards Principais) */
+.dashboard-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex-grow: 1; /* Empurra o footer para baixo */
+}
+
+.card {
+    background-color: var(--cor-card);
+    padding: 20px;
+    border-radius: var(--raio-borda);
+    text-decoration: none;
+    color: var(--cor-texto);
+    box-shadow: var(--sombra);
+    border: 1px solid var(--cor-borda);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 12px rgba(44, 38, 33, 0.12);
+}
+
+.card-icon {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+}
+
+/* Ajustando a fonte de textos menores e descrições para leitura moderna (sem serifa) */
+.card p, .status-indicator {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: var(--cor-texto-secundario);
+}
+
+/* 7. Rodapé (Footer) */
+footer {
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 10px;
+}
+
+.status-indicator {
+    font-size: 0.8rem;
+    color: var(--cor-texto-secundario);
+    background-color: var(--cor-borda);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 500;
+}

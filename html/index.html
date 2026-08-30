@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Projeto Renascença</title>
+    <!--Na linha abaixo é linkado a pagina de estilo que será criado posteriormente-->
+    <link rel='stylesheet' href='/css/index.css'>
+</head>
+<body>
+
+    <header>
+        <!--A tag <span> é utilizada com o ID para que o JavaScript possa alterar o nome no futuro-->
+        <h1>Olá, <span id="nome_usuario">João</span>!</h1>
+
+        <!--Um ID para a frase motivacional, facilitando a troca automática depois-->
+        <p id="frase_diaria">"Seja curioso como Leonardo da Vinci foi!"</p>
+        <!-- outra opção de frase, seja forte e humano como Jesus foi-->
+        <!--Estrutura inicial do mood tracker-->
+
+        <div class="mood-tracker">
+            <h2>Como você está se sentindo agora?</h2>
+            <div class="mood-options">
+                <!-- Emojis funcionam perfeitamente como ícones nativos sem pesar o app -->
+                <button class="mood-button" data-mood="feliz">😊</button>
+                <button class="mood-button" data-mood="triste">😢</button>
+                <button class="mood-button" data-mood="animado">😎</button>
+                <button class="mood-button" data-mood="cansado">😴</button>
+                <button class="mood-button" data-mood="estressado">😡</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="dashboard-menu">
+        <!-- Card de Hábitos -->
+        <a href="habitos.html" class="card">
+        <span class="card-icon">🏃‍♂️</span>
+        <h3>Hábitos</h3>
+        <p>Corridas matinais e exercícios</p>
+        </a>
+
+        <!-- Card de Diário -->
+        <a href="diario.html" class="card">
+        <span class="card-icon">📓</span>
+        <h3>Diários</h3>
+        <p>Seus registros e pensamentos</p>
+        </a>
+
+        <!-- Card de Faculdade -->
+        <a href="faculdade.html" class="card">
+        <span class="card-icon">🎓</span>
+        <h3>Faculdade</h3>
+        <p>Provas, TADS e resumos</p>
+        </a>
+
+
+        <!-- Dica: Use a tag <a> (âncora/link) para cada card. 
+             Você precisará de cards para:
+             1. Hábitos (corridas matinais, exercícios)
+             2. Diário
+             3. Faculdade (onde ficam as datas, como as provas do dia 14)
+        -->
+    </main>
+
+    <footer>
+        <span class="status-indicator">● Offline (Salvando localmente)</span>
+    </footer>
+
+    <!--Carregando o banco PouchDB da internet (ou do cache do navegador, caso offline)-->
+    <script src="https://cdn.jsdelivr.net/npm/pouchdb@8.0.1/dist/pouchdb.min.js"></script>
+
+    <!--Carregar arquivo lógica JS-->
+    <script src="/js/habitos.js"></script>
+</body>
+</html>

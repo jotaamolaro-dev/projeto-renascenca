@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Feed</title>
+    <!-- 1. PRIMEIRO carregamos as variáveis de cores e fontes base -->
+    <link rel='stylesheet' href='/css/index.css'>
+    <link rel='stylesheet' href='/css/feed.css'>
+</head>
+<body>
+    
+<header class="header-feed">
+    <div class="topo-feed">
+        <a href="/html/diario.html" class="link-voltar">← Voltar à Estante</a>
+        <!-- Este título será trocado pelo JS dependendo do caderno que você abriu -->
+         <h2 id="titulo-caderno-atual">Carregando Diário...</h2>
+    </div>
+
+    <button id="btn-nova-memoria" class="btn-primario">+ Nova Memória</button>
+</header>
+
+<main class="timeline" id="container-timeline">
+    <!--O Js do PouchDB vai injetar as postagens antigas aquo-->
+
+        <!-- Mensagenm caso o diário esteja vazio -->
+    <p id="msg-vazio" style="text-align: center; color: var(--cor-texto-secundario); padding: 40px 0;">
+        Este diário está em branco. Comece a registrar sua história.
+    </p>
+</main>
+
+<!-- Modal Escondido: A "tela" que sobe quando você clica em + Nova Memória -->
+ <div id="modal-escrever" class="modal oculto">
+    <div class="modal-conteudo">
+    <h3>Registrar Memória</h3>
+
+    <input type="text" id="input-titulo" placeholder="Título (opcional)">
+    <textarea id="input-texto" rows="5" placeholder="O que você deseja registrar agora?"></textarea>
+
+    <!-- Aqui no futuro colocaremos o botão de "Anexar Foto" -->
+     <!--quero também futuramente incluir de acordo com os metadados da foto, a localização num mapa-->
+
+        <div class="modal-acoes">
+            <button id="btn-fechar-modal" class="btn-secundario">Cancelar</button>
+            <button id="btn-salvar-post" class="btn-primario">Salvar no Diário</button>
+        </div>
+     </div>
+ </div>
+
+    <!-- PouchDB -->
+    <script src="https://cdn.jsdelivr.net/npm/pouchdb@8.0.1/dist/pouchdb.min.js"></script>
+    <script src="/js/feed.js"></script>
+
+</body>
+</html>
